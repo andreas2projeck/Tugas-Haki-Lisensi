@@ -1,13 +1,3 @@
-# CONTOH LAPORAN DRAF (PERTEMUAN 2)
-
-### DRAF DOKUMEN LEGALITAS & KLAIM HAKI PRODUK DIGITAL
-
-**Disusun Oleh:**
-
-- **Nama Siswa:** Muhammad Andrian R
-- **Kelas / Jurusan:** XI RPL 3
-- **Mata Pelajaran:** Kreativitas Inovasi dan Kewirausahaan (KIK)
-- **Tanggal Penyelesaian:** 28 Oktober 2026
 
 ## A. Identitas Produk Perangkat Lunak
 
